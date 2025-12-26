@@ -1,0 +1,46 @@
+weblayr-restaurant/
+├── src/
+│   ├── main/
+│   │   ├── java/
+│   │   │   ├── com/
+│   │   │   │   └── weblayr/
+│   │   │   │       ├── controller/ (Servlets)
+│   │   │   │       │   ├── MenuServlet.java
+│   │   │   │       │   ├── OrderServlet.java
+│   │   │   │       │   └── CustomerServlet.java
+│   │   │   │       ├── service/ (Business Logic Layer)
+│   │   │   │       │   ├── MenuService.java
+│   │   │   │       │   ├── OrderService.java
+│   │   │   │       │   ├── PaymentService.java
+│   │   │   │       │   ├── ReceiptService.java
+│   │   │   │       │   └── DeliveryService.java
+│   │   │   │       ├── dao/ (Data Access Layer)
+│   │   │   │       │   ├── MenuDAO.java
+│   │   │   │       │   ├── OrderDAO.java
+│   │   │   │       │   ├── CustomerDAO.java
+│   │   │   │       │   └── PaymentDAO.java
+│   │   │   │       ├── model/ (DTOs/Entities)
+│   │   │   │       │   ├── Customer.java
+│   │   │   │       │   ├── MenuItem.java
+│   │   │   │       │   ├── Order.java
+│   │   │   │       │   └── OrderItem.java
+│   │   │   │       └── util/
+│   │   │   │           └── DatabaseConnection.java
+│   │   │   └── webapp/
+│   │   │       ├── WEB-INF/
+│   │   │       │   └── web.xml
+│   │   │       ├── css/
+│   │   │       │   └── styles.css
+│   │   │       ├── js/
+│   │   │       │   └── scripts.js
+│   │   │       └── views/
+│   │   │           ├── index.jsp
+│   │   │           ├── menu.jsp
+│   │   │           ├── cart.jsp
+│   │   │           ├── checkout.jsp
+│   │   │           ├── order-status.jsp
+│   │   │           └── admin/
+│   │   │               └── dashboard.jsp
+│   │   └── resources/
+│   │       └── db.properties
+└── pom.xml (Maven)
